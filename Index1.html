@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Style1.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="H1">Result</h1>
+        <br><br>
+        <select id="S1">
+            <option value="Maths">Maths</option>
+            <option value="Science">Science</option>
+            <option value="English">English</option>
+            <option value="History">History</option>
+        </select>
+        <input type="number" value="0" id="Maths">
+        <br><br>
+        <select id="S2">
+            <option value="Maths">Maths</option>
+            <option value="Science">Science</option>
+            <option value="English">English</option>
+            <option value="History">History</option>
+        </select>
+        <input type="number" value="0" id="Science">
+        <br><br>
+        <select id="S3">
+            <option value="Maths">Maths</option>
+            <option value="Science">Science</option>
+            <option value="English">English</option>
+            <option value="History">History</option>
+        </select>
+        <input type="number" value="0" id="English">
+        <br><br>
+        <select id="S4">
+            <option value="Maths">Maths</option>
+            <option value="Science">Science</option>
+            <option value="English">English</option>
+            <option value="History">History</option>
+        </select>
+        <input type="number" value="0" id="History">
+        <br><br>
+        <button onclick="Submit()">Submit</button>
+    <p id="Para"></p>
+    <script>
+        function Submit(){
+            var Maths=parseInt(document.getElementById("Maths").value);
+            var Science=parseInt(document.getElementById("Science").value);
+            var English = parseInt(document.getElementById("English").value);
+            var History = parseInt(document.getElementById("History").value);
+            var Total=Maths+Science+English+History;
+            var Percentage=(Total/400)*100;
+            document.getElementById("Para").innerHTML="Percentage: "+Percentage+"%";
+        }
+    </script>
+</body>
+</html>

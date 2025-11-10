@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="Heading">Vote</h1>
+    <form>
+        <fieldset id="Form">
+    <label for="Age">Enter Age:</label>
+    <input type="number" value="0" id="Age">
+    <br><br>
+    <button onclick="Submit()">Submit</button>
+    </form>
+    <script>
+        function Submit(){
+        var Age = parseInt(document.getElementById("Age").value);
+        if(Age>=18){
+            document.write("You are eligible to vote.");
+        }
+        else{
+            document.write("You are not eligible to vote.");
+        }
+    }
+    </script>
+</body>
+</html>

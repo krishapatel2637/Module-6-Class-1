@@ -1,0 +1,59 @@
+html,body{
+    margin:0;
+    padding:0;
+    background-color: rgb(254, 213, 248);
+}
+#S1{
+    background-color: rgb(144, 205, 238);
+    padding:2px;
+    margin:5px auto;
+    border:2px solid;
+    border-color:rgb(0, 11, 128);
+}
+#S2{
+    background-color: rgb(144, 205, 238);
+    padding: 2px;
+    margin: 5px auto;
+    border: 2px solid;
+    border-color: rgb(0, 11, 128);
+}
+#S3{
+    background-color: rgb(144, 205, 238);
+    padding: 2px;
+    margin: 5px auto;
+    border: 2px solid;
+    border-color: rgb(0, 11, 128);
+}
+#S4{
+    background-color: rgb(144, 205, 238);
+    padding: 2px;
+    margin: 5px auto;
+    border: 2px solid;
+    border-color: rgb(0, 11, 128);
+}
+#Para{
+    text-align: center;
+    color: rgb(28, 0, 139);
+    font-family: 'Times New Roman', Times, serif;
+}
+#Maths{
+    width:50px;
+    border:2px solid;
+}
+#Science{
+    width: 50px;
+    border: 2px solid;
+}
+#English{
+    width: 50px;
+    border: 2px solid;
+}
+#History{
+    width: 50px;
+    border: 2px solid;
+}
+#H1{
+    text-align: center;
+    color: rgb(28, 0, 139);
+    font-family: 'Times New Roman', Times, serif;
+}

@@ -1,0 +1,22 @@
+html,body{
+    margin:0;
+    padding:0;
+    background-color: antiquewhite;
+}
+#Form{
+    background-color: lightblue;
+    width:300px;
+    padding:20px;
+    margin:50px auto;
+    border:2px solid;
+    border-color:rgb(0, 42, 255);
+}
+#Heading{
+    text-align:center;
+    color:rgb(28, 0, 139);
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: solid underline;
+}
+#Age{
+    width:50px;
+}
